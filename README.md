@@ -1,9 +1,7 @@
-<!-- Arquivo para: Marllon-A-TI/Marllon-A-TI/README.md (substitui o atual, só após o "Aprovado") -->
-
 # Marllon Araújo de Oliveira
 
 **Engenheiro de Software Python · Backend & Full-Stack · Segurança de Aplicações**
-Itaboraí – RJ, Brasil · [erpfluxo.com.br](https://erpfluxo.com.br) · marllon.araujo.ti@gmail.com
+Itaboraí – RJ, Brasil · [erpfluxo.com.br](https://erpfluxo.com.br) · [LinkedIn](https://www.linkedin.com/in/marllon-araujo-ti) · marllon.araujo.ti@gmail.com
 
 Criei e opero sozinho o **Ecossistema Fluxo**, um ERP SaaS multi-vertente em produção para o comércio de bairro. Cuido do produto de ponta a ponta: arquitetura, backend, PWAs, instalador desktop Windows, serviços serverless no Google Cloud, segurança e qualidade.
 
@@ -39,7 +37,7 @@ flowchart LR
     PWA --> RUN
 ```
 
-A loja vende mesmo sem internet. Quando a conexão volta, o app local sincroniza com a nuvem.
+O sistema continua funcionando no balcão mesmo se a internet cair. Quando a conexão volta, o app local sincroniza com a nuvem.
 
 ## Destaques de engenharia
 
